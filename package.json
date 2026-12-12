@@ -1,0 +1,12 @@
+{
+  "name": "langchain-workflow-orchestrator",
+  "version": "1.0.0",
+  "description": "TypeScript + Node.js LangChain multi-agent DAG workflow orchestrator",
+  "scripts": {
+    "test": "node tests/run.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.2.0",
+    "@langchain/openai": "^0.2.0"
+  }
+}
